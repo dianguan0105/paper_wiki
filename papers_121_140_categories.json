@@ -1,0 +1,174 @@
+{
+  "PIIS0092867424002368": {
+    "primary": "imaging",
+    "secondary": null,
+    "all": [
+      "imaging"
+    ]
+  },
+  "PIIS0092867424002484": {
+    "primary": "imaging",
+    "secondary": "single-cell",
+    "all": [
+      "imaging",
+      "single-cell",
+      "proteomics"
+    ]
+  },
+  "PIIS0092867424002526": {
+    "primary": "genomics",
+    "secondary": null,
+    "all": [
+      "genomics"
+    ]
+  },
+  "PIIS009286742400254X": {
+    "primary": "spatial",
+    "secondary": "transcriptomics",
+    "all": [
+      "spatial",
+      "transcriptomics",
+      "single-cell"
+    ]
+  },
+  "PIIS0092867424003076": {
+    "primary": "neuroscience",
+    "secondary": "transcriptomics",
+    "all": [
+      "neuroscience",
+      "transcriptomics",
+      "single-cell"
+    ]
+  },
+  "PIIS009286742400312X": {
+    "primary": "cancer",
+    "secondary": "genomics",
+    "all": [
+      "cancer",
+      "genomics",
+      "microbe"
+    ]
+  },
+  "PIIS0092867424003155": {
+    "primary": "proteomics",
+    "secondary": null,
+    "all": [
+      "proteomics"
+    ]
+  },
+  "PIIS0092867424003180": {
+    "primary": "drug-discovery",
+    "secondary": "cancer",
+    "all": [
+      "drug-discovery",
+      "cancer",
+      "genomics"
+    ]
+  },
+  "PIIS009286742400357X": {
+    "primary": "single-cell",
+    "secondary": "development",
+    "all": [
+      "single-cell",
+      "development",
+      "transcriptomics"
+    ]
+  },
+  "PIIS0092867424004021": {
+    "primary": "proteomics",
+    "secondary": "plant",
+    "all": [
+      "proteomics",
+      "plant"
+    ]
+  },
+  "PIIS0092867424004070": {
+    "primary": "single-cell",
+    "secondary": "development",
+    "all": [
+      "single-cell",
+      "development",
+      "imaging"
+    ]
+  },
+  "PIIS0092867424004082": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "cancer"
+    ]
+  },
+  "PIIS0092867424005178": {
+    "primary": "biosensors",
+    "secondary": "development",
+    "all": [
+      "biosensors",
+      "development",
+      "imaging"
+    ]
+  },
+  "PIIS0092867424005221": {
+    "primary": "microbe",
+    "secondary": "drug-discovery",
+    "all": [
+      "microbe",
+      "drug-discovery",
+      "genomics"
+    ]
+  },
+  "PIIS0092867424005324": {
+    "primary": "microbe",
+    "secondary": "immunology",
+    "all": [
+      "microbe",
+      "immunology",
+      "drug-discovery"
+    ]
+  },
+  "PIIS009286742400583X": {
+    "primary": "cancer",
+    "secondary": "genomics",
+    "all": [
+      "cancer",
+      "genomics",
+      "proteomics"
+    ]
+  },
+  "PIIS0092867424006457": {
+    "primary": "transcriptomics",
+    "secondary": "single-cell",
+    "all": [
+      "transcriptomics",
+      "single-cell",
+      "development"
+    ]
+  },
+  "PIIS0092867424007098": {
+    "primary": "neuroscience",
+    "secondary": "biosensors",
+    "all": [
+      "neuroscience",
+      "biosensors",
+      "imaging"
+    ]
+  },
+  "PIIS0092867424007128": {
+    "primary": "single-cell",
+    "secondary": "cancer",
+    "all": [
+      "single-cell",
+      "cancer",
+      "immunology"
+    ]
+  },
+  "PIIS009286742400833X": {
+    "primary": "microbe",
+    "secondary": "genomics",
+    "all": [
+      "microbe",
+      "genomics"
+    ]
+  }
+}

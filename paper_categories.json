@@ -1,0 +1,3177 @@
+{
+  "PIIS0092867421002944": {
+    "primary": "genomics",
+    "secondary": "cancer",
+    "all": [
+      "genomics",
+      "cancer",
+      "human"
+    ],
+    "scores": {
+      "genomics": 11,
+      "cancer": 8,
+      "human": 5,
+      "drug-discovery": 5,
+      "development": 2
+    }
+  },
+  "PIIS0092867421003536": {
+    "primary": "epigenomics",
+    "secondary": "crispr",
+    "all": [
+      "epigenomics",
+      "crispr",
+      "genomics"
+    ],
+    "scores": {
+      "epigenomics": 14,
+      "crispr": 8,
+      "genomics": 4,
+      "transcriptomics": 3,
+      "development": 3
+    }
+  },
+  "PIIS0092867421003743": {
+    "primary": "neuroscience",
+    "secondary": "biosensors",
+    "all": [
+      "neuroscience",
+      "biosensors",
+      "drug-discovery"
+    ],
+    "scores": {
+      "neuroscience": 6,
+      "biosensors": 5,
+      "drug-discovery": 4,
+      "epigenomics": 3,
+      "genomics": 2
+    }
+  },
+  "PIIS0092867421004293": {
+    "primary": "transcriptomics",
+    "secondary": "immunology",
+    "all": [
+      "transcriptomics",
+      "immunology",
+      "genomics"
+    ],
+    "scores": {
+      "transcriptomics": 7,
+      "immunology": 7,
+      "genomics": 5,
+      "single-cell": 3,
+      "epigenomics": 3
+    }
+  },
+  "PIIS0092867421004384": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "development"
+    ],
+    "scores": {
+      "single-cell": 13,
+      "transcriptomics": 5,
+      "development": 5,
+      "neuroscience": 4,
+      "immunology": 4
+    }
+  },
+  "PIIS0092867421004463": {
+    "primary": "proteomics",
+    "secondary": "drug-discovery",
+    "all": [
+      "proteomics",
+      "drug-discovery",
+      "genomics"
+    ],
+    "scores": {
+      "proteomics": 10,
+      "drug-discovery": 4,
+      "genomics": 2,
+      "cancer": 2,
+      "development": 2
+    }
+  },
+  "PIIS0092867421004931": {
+    "primary": "single-cell",
+    "secondary": "epigenomics",
+    "all": [
+      "single-cell",
+      "epigenomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "single-cell": 12,
+      "epigenomics": 11,
+      "transcriptomics": 8,
+      "plant": 6,
+      "genomics": 4
+    }
+  },
+  "PIIS0092867421005043": {
+    "primary": "plant",
+    "secondary": "transcriptomics",
+    "all": [
+      "plant",
+      "transcriptomics",
+      "development"
+    ],
+    "scores": {
+      "plant": 12,
+      "transcriptomics": 6,
+      "development": 5,
+      "genomics": 3,
+      "epigenomics": 3
+    }
+  },
+  "PIIS0092867421005316": {
+    "primary": "development",
+    "secondary": "single-cell",
+    "all": [
+      "development",
+      "single-cell",
+      "cell-atlas"
+    ],
+    "scores": {
+      "development": 13,
+      "single-cell": 9,
+      "cell-atlas": 4,
+      "transcriptomics": 3,
+      "human": 3
+    }
+  },
+  "PIIS0092867421005328": {
+    "primary": "imaging",
+    "secondary": "immunology",
+    "all": [
+      "imaging",
+      "immunology",
+      "development"
+    ],
+    "scores": {
+      "imaging": 9,
+      "immunology": 3,
+      "development": 3,
+      "spatial": 2,
+      "mouse": 2
+    }
+  },
+  "PIIS0092867421005377": {
+    "primary": "development",
+    "secondary": "transcriptomics",
+    "all": [
+      "development",
+      "transcriptomics",
+      "drug-discovery"
+    ],
+    "scores": {
+      "development": 21,
+      "transcriptomics": 3,
+      "drug-discovery": 3,
+      "single-cell": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS009286742100581X": {
+    "primary": "genomics",
+    "secondary": "plant",
+    "all": [
+      "genomics",
+      "plant",
+      "human"
+    ],
+    "scores": {
+      "genomics": 11,
+      "plant": 3,
+      "human": 2,
+      "development": 2,
+      "evolution": 2
+    }
+  },
+  "PIIS0092867421005833": {
+    "primary": "single-cell",
+    "secondary": "immunology",
+    "all": [
+      "single-cell",
+      "immunology",
+      "genomics"
+    ],
+    "scores": {
+      "single-cell": 10,
+      "immunology": 9,
+      "genomics": 5,
+      "transcriptomics": 5,
+      "epigenomics": 5
+    }
+  },
+  "PIIS0092867421006279": {
+    "primary": "spatial",
+    "secondary": "transcriptomics",
+    "all": [
+      "spatial",
+      "transcriptomics",
+      "single-cell"
+    ],
+    "scores": {
+      "spatial": 8,
+      "transcriptomics": 5,
+      "single-cell": 4,
+      "genomics": 3,
+      "development": 2
+    }
+  },
+  "PIIS0092867421006309": {
+    "primary": "single-cell",
+    "secondary": "immunology",
+    "all": [
+      "single-cell",
+      "immunology",
+      "human"
+    ],
+    "scores": {
+      "single-cell": 7,
+      "immunology": 6,
+      "human": 4,
+      "genomics": 3,
+      "transcriptomics": 3
+    }
+  },
+  "PIIS0092867421007042": {
+    "primary": "proteomics",
+    "secondary": "genomics",
+    "all": [
+      "proteomics",
+      "genomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "proteomics": 10,
+      "genomics": 3,
+      "transcriptomics": 3,
+      "single-cell": 3,
+      "development": 3
+    }
+  },
+  "PIIS0092867421007583": {
+    "primary": "single-cell",
+    "secondary": "neuroscience",
+    "all": [
+      "single-cell",
+      "neuroscience",
+      "transcriptomics"
+    ],
+    "scores": {
+      "single-cell": 6,
+      "neuroscience": 6,
+      "transcriptomics": 4,
+      "epigenomics": 3,
+      "genomics": 2
+    }
+  },
+  "PIIS0092867421008242": {
+    "primary": "crispr",
+    "secondary": "drug-discovery",
+    "all": [
+      "crispr",
+      "drug-discovery",
+      "genomics"
+    ],
+    "scores": {
+      "crispr": 6,
+      "drug-discovery": 6,
+      "genomics": 3,
+      "epigenomics": 3,
+      "microbe": 3
+    }
+  },
+  "PIIS0092867421008576": {
+    "primary": "cancer",
+    "secondary": "epigenomics",
+    "all": [
+      "cancer",
+      "epigenomics",
+      "genomics"
+    ],
+    "scores": {
+      "cancer": 8,
+      "epigenomics": 7,
+      "genomics": 5,
+      "proteomics": 5,
+      "human": 5
+    }
+  },
+  "PIIS009286742100876X": {
+    "primary": "neuroscience",
+    "secondary": "imaging",
+    "all": [
+      "neuroscience",
+      "imaging",
+      "transcriptomics"
+    ],
+    "scores": {
+      "neuroscience": 8,
+      "imaging": 6,
+      "transcriptomics": 5,
+      "single-cell": 4,
+      "development": 3
+    }
+  },
+  "PIIS0092867421009417": {
+    "primary": "human",
+    "secondary": "genomics",
+    "all": [
+      "human",
+      "genomics",
+      "drug-discovery"
+    ],
+    "scores": {
+      "human": 6,
+      "genomics": 5,
+      "drug-discovery": 4,
+      "transcriptomics": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867421009429": {
+    "primary": "single-cell",
+    "secondary": "epigenomics",
+    "all": [
+      "single-cell",
+      "epigenomics",
+      "development"
+    ],
+    "scores": {
+      "single-cell": 10,
+      "epigenomics": 10,
+      "development": 7,
+      "neuroscience": 6,
+      "transcriptomics": 5
+    }
+  },
+  "PIIS0092867421009971": {
+    "primary": "cancer",
+    "secondary": "genomics",
+    "all": [
+      "cancer",
+      "genomics",
+      "epigenomics"
+    ],
+    "scores": {
+      "cancer": 7,
+      "genomics": 6,
+      "epigenomics": 6,
+      "transcriptomics": 4,
+      "human": 4
+    }
+  },
+  "PIIS0092867421009995": {
+    "primary": "genomics",
+    "secondary": "transcriptomics",
+    "all": [
+      "genomics",
+      "transcriptomics",
+      "epigenomics"
+    ],
+    "scores": {
+      "genomics": 6,
+      "transcriptomics": 4,
+      "epigenomics": 3,
+      "development": 3,
+      "human": 2
+    }
+  },
+  "PIIS0092867421010618": {
+    "primary": "cancer",
+    "secondary": "single-cell",
+    "all": [
+      "cancer",
+      "single-cell",
+      "immunology"
+    ],
+    "scores": {
+      "cancer": 7,
+      "single-cell": 6,
+      "immunology": 6,
+      "human": 5,
+      "genomics": 4
+    }
+  },
+  "PIIS0092867421011090": {
+    "primary": "biosensors",
+    "secondary": "imaging",
+    "all": [
+      "biosensors",
+      "imaging",
+      "development"
+    ],
+    "scores": {
+      "biosensors": 7,
+      "imaging": 2,
+      "development": 2
+    }
+  },
+  "PIIS0092867421011168": {
+    "primary": "transcriptomics",
+    "secondary": "proteomics",
+    "all": [
+      "transcriptomics",
+      "proteomics",
+      "human"
+    ],
+    "scores": {
+      "transcriptomics": 3,
+      "proteomics": 3,
+      "human": 3,
+      "development": 3,
+      "genomics": 2
+    }
+  },
+  "PIIS0092867421011764": {
+    "primary": "crispr",
+    "secondary": "genomics",
+    "all": [
+      "crispr",
+      "genomics",
+      "epigenomics"
+    ],
+    "scores": {
+      "crispr": 7,
+      "genomics": 4,
+      "epigenomics": 4,
+      "transcriptomics": 2,
+      "drug-discovery": 2
+    }
+  },
+  "PIIS0092867421012794": {
+    "primary": "single-cell",
+    "secondary": "epigenomics",
+    "all": [
+      "single-cell",
+      "epigenomics",
+      "genomics"
+    ],
+    "scores": {
+      "single-cell": 9,
+      "epigenomics": 9,
+      "genomics": 5,
+      "cell-atlas": 3,
+      "development": 3
+    }
+  },
+  "PIIS0092867421013209": {
+    "primary": "biosensors",
+    "secondary": "imaging",
+    "all": [
+      "biosensors",
+      "imaging",
+      "single-cell"
+    ],
+    "scores": {
+      "biosensors": 4,
+      "imaging": 3,
+      "single-cell": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867421013398": {
+    "primary": "neuroscience",
+    "secondary": "transcriptomics",
+    "all": [
+      "neuroscience",
+      "transcriptomics",
+      "spatial"
+    ],
+    "scores": {
+      "neuroscience": 7,
+      "transcriptomics": 4,
+      "spatial": 4,
+      "imaging": 4,
+      "single-cell": 3
+    }
+  },
+  "PIIS0092867421014264": {
+    "primary": "single-cell",
+    "secondary": "cancer",
+    "all": [
+      "single-cell",
+      "cancer",
+      "human"
+    ],
+    "scores": {
+      "single-cell": 8,
+      "cancer": 7,
+      "human": 6,
+      "transcriptomics": 5,
+      "immunology": 5
+    }
+  },
+  "PIIS0092867421014288": {
+    "primary": "plant",
+    "secondary": "transcriptomics",
+    "all": [
+      "plant",
+      "transcriptomics",
+      "genomics"
+    ],
+    "scores": {
+      "plant": 5,
+      "transcriptomics": 4,
+      "genomics": 3,
+      "epigenomics": 3,
+      "development": 2
+    }
+  },
+  "PIIS0092867421014811": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "immunology"
+    ],
+    "scores": {
+      "single-cell": 9,
+      "transcriptomics": 6,
+      "immunology": 5,
+      "spatial": 4,
+      "imaging": 4
+    }
+  },
+  "PIIS0092867421015415": {
+    "primary": "microbe",
+    "secondary": "genomics",
+    "all": [
+      "microbe",
+      "genomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "microbe": 5,
+      "genomics": 2,
+      "transcriptomics": 2,
+      "epigenomics": 2,
+      "plant": 2
+    }
+  },
+  "PIIS0092867421015634": {
+    "primary": "neuroscience",
+    "secondary": "proteomics",
+    "all": [
+      "neuroscience",
+      "proteomics",
+      "spatial"
+    ],
+    "scores": {
+      "neuroscience": 8,
+      "proteomics": 7,
+      "spatial": 3,
+      "human": 3,
+      "development": 3
+    }
+  },
+  "PIIS0092867421015658": {
+    "primary": "single-cell",
+    "secondary": "cancer",
+    "all": [
+      "single-cell",
+      "cancer",
+      "immunology"
+    ],
+    "scores": {
+      "single-cell": 9,
+      "cancer": 8,
+      "immunology": 5,
+      "transcriptomics": 4,
+      "human": 4
+    }
+  },
+  "PIIS0092867422000034": {
+    "primary": "cancer",
+    "secondary": "human",
+    "all": [
+      "cancer",
+      "human",
+      "genomics"
+    ],
+    "scores": {
+      "cancer": 7,
+      "human": 5,
+      "genomics": 4,
+      "immunology": 2,
+      "development": 2
+    }
+  },
+  "PIIS0092867422000708": {
+    "primary": "immunology",
+    "secondary": "transcriptomics",
+    "all": [
+      "immunology",
+      "transcriptomics",
+      "human"
+    ],
+    "scores": {
+      "immunology": 9,
+      "transcriptomics": 4,
+      "human": 4,
+      "drug-discovery": 4,
+      "single-cell": 3
+    }
+  },
+  "PIIS0092867422001349": {
+    "primary": "neuroscience",
+    "secondary": "imaging",
+    "all": [
+      "neuroscience",
+      "imaging",
+      "genomics"
+    ],
+    "scores": {
+      "neuroscience": 9,
+      "imaging": 4,
+      "genomics": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867422001970": {
+    "primary": "neuroscience",
+    "secondary": "epigenomics",
+    "all": [
+      "neuroscience",
+      "epigenomics",
+      "biosensors"
+    ],
+    "scores": {
+      "neuroscience": 6,
+      "epigenomics": 2,
+      "biosensors": 2,
+      "imaging": 2,
+      "development": 2
+    }
+  },
+  "PIIS0092867422003336": {
+    "primary": "immunology",
+    "secondary": "synthetic-biology",
+    "all": [
+      "immunology",
+      "synthetic-biology",
+      "genomics"
+    ],
+    "scores": {
+      "immunology": 3,
+      "synthetic-biology": 3,
+      "genomics": 2,
+      "transcriptomics": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867422003890": {
+    "primary": "crispr",
+    "secondary": "genomics",
+    "all": [
+      "crispr",
+      "genomics",
+      "development"
+    ],
+    "scores": {
+      "crispr": 6,
+      "genomics": 4,
+      "development": 3,
+      "human": 2,
+      "microbe": 2
+    }
+  },
+  "PIIS0092867422003907": {
+    "primary": "spatial",
+    "secondary": "neuroscience",
+    "all": [
+      "spatial",
+      "neuroscience",
+      "drug-discovery"
+    ],
+    "scores": {
+      "spatial": 4,
+      "neuroscience": 4,
+      "drug-discovery": 4,
+      "transcriptomics": 2,
+      "biosensors": 2
+    }
+  },
+  "PIIS0092867422003993": {
+    "primary": "single-cell",
+    "secondary": "spatial",
+    "all": [
+      "single-cell",
+      "spatial",
+      "transcriptomics"
+    ],
+    "scores": {
+      "single-cell": 6,
+      "spatial": 6,
+      "transcriptomics": 5,
+      "development": 5,
+      "epigenomics": 4
+    }
+  },
+  "PIIS0092867422004615": {
+    "primary": "genomics",
+    "secondary": "cancer",
+    "all": [
+      "genomics",
+      "cancer",
+      "drug-discovery"
+    ],
+    "scores": {
+      "genomics": 5,
+      "cancer": 5,
+      "drug-discovery": 5,
+      "human": 4,
+      "proteomics": 3
+    }
+  },
+  "PIIS0092867422004640": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human",
+      "transcriptomics"
+    ],
+    "scores": {
+      "genomics": 10,
+      "human": 3,
+      "transcriptomics": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867422005360": {
+    "primary": "cancer",
+    "secondary": "genomics",
+    "all": [
+      "cancer",
+      "genomics",
+      "human"
+    ],
+    "scores": {
+      "cancer": 6,
+      "genomics": 5,
+      "human": 5,
+      "neuroscience": 5,
+      "development": 5
+    }
+  },
+  "PIIS0092867422007127": {
+    "primary": "single-cell",
+    "secondary": "cancer",
+    "all": [
+      "single-cell",
+      "cancer",
+      "immunology"
+    ],
+    "scores": {
+      "single-cell": 9,
+      "cancer": 8,
+      "immunology": 7,
+      "human": 5,
+      "neuroscience": 4
+    }
+  },
+  "PIIS0092867422007887": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human"
+    ],
+    "scores": {
+      "genomics": 9,
+      "human": 5
+    }
+  },
+  "PIIS0092867422008431": {
+    "primary": "microbe",
+    "secondary": "human",
+    "all": [
+      "microbe",
+      "human",
+      "immunology"
+    ],
+    "scores": {
+      "microbe": 6,
+      "human": 3,
+      "immunology": 3,
+      "metabolomics": 2,
+      "mouse": 2
+    }
+  },
+  "PIIS0092867422009163": {
+    "primary": "biosensors",
+    "secondary": "neuroscience",
+    "all": [
+      "biosensors",
+      "neuroscience",
+      "single-cell"
+    ],
+    "scores": {
+      "biosensors": 7,
+      "neuroscience": 5,
+      "single-cell": 3,
+      "imaging": 3,
+      "genomics": 2
+    }
+  },
+  "PIIS0092867422009916": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human",
+      "transcriptomics"
+    ],
+    "scores": {
+      "genomics": 10,
+      "human": 5,
+      "transcriptomics": 2
+    }
+  },
+  "PIIS0092867422011187": {
+    "primary": "microbe",
+    "secondary": "genomics",
+    "all": [
+      "microbe",
+      "genomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "microbe": 5,
+      "genomics": 4,
+      "transcriptomics": 3,
+      "plant": 3,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867422011199": {
+    "primary": "immunology",
+    "secondary": "genomics",
+    "all": [
+      "immunology",
+      "genomics",
+      "human"
+    ],
+    "scores": {
+      "immunology": 5,
+      "genomics": 4,
+      "human": 4,
+      "microbe": 3,
+      "drug-discovery": 3
+    }
+  },
+  "PIIS0092867422011278": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human",
+      "cancer"
+    ],
+    "scores": {
+      "genomics": 5,
+      "human": 5,
+      "cancer": 5,
+      "immunology": 5,
+      "transcriptomics": 4
+    }
+  },
+  "PIIS0092867422011680": {
+    "primary": "development",
+    "secondary": "single-cell",
+    "all": [
+      "development",
+      "single-cell",
+      "epigenomics"
+    ],
+    "scores": {
+      "development": 9,
+      "single-cell": 7,
+      "epigenomics": 6,
+      "neuroscience": 6,
+      "transcriptomics": 4
+    }
+  },
+  "PIIS0092867422011746": {
+    "primary": "synthetic-biology",
+    "secondary": "epigenomics",
+    "all": [
+      "synthetic-biology",
+      "epigenomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "synthetic-biology": 5,
+      "epigenomics": 3,
+      "transcriptomics": 2,
+      "proteomics": 2,
+      "metabolomics": 2
+    }
+  },
+  "PIIS0092867422012478": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human",
+      "cancer"
+    ],
+    "scores": {
+      "genomics": 10,
+      "human": 4,
+      "cancer": 2
+    }
+  },
+  "PIIS0092867422012545": {
+    "primary": "epigenomics",
+    "secondary": "single-cell",
+    "all": [
+      "epigenomics",
+      "single-cell",
+      "transcriptomics"
+    ],
+    "scores": {
+      "epigenomics": 9,
+      "single-cell": 5,
+      "transcriptomics": 4,
+      "spatial": 4,
+      "genomics": 3
+    }
+  },
+  "PIIS0092867422012582": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "epigenomics"
+    ],
+    "scores": {
+      "single-cell": 9,
+      "transcriptomics": 6,
+      "epigenomics": 6,
+      "development": 6,
+      "neuroscience": 5
+    }
+  },
+  "PIIS0092867422013186": {
+    "primary": "human",
+    "secondary": "genomics",
+    "all": [
+      "human",
+      "genomics",
+      "proteomics"
+    ],
+    "scores": {
+      "human": 3,
+      "genomics": 2,
+      "proteomics": 2,
+      "mouse": 2
+    }
+  },
+  "PIIS0092867422013241": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human",
+      "development"
+    ],
+    "scores": {
+      "genomics": 9,
+      "human": 5,
+      "development": 2
+    }
+  },
+  "PIIS0092867422013599": {
+    "primary": "crispr",
+    "secondary": "spatial",
+    "all": [
+      "crispr",
+      "spatial",
+      "genomics"
+    ],
+    "scores": {
+      "crispr": 6,
+      "spatial": 4,
+      "genomics": 3,
+      "immunology": 3,
+      "transcriptomics": 2
+    }
+  },
+  "PIIS0092867422014155": {
+    "primary": "development",
+    "secondary": "single-cell",
+    "all": [
+      "development",
+      "single-cell",
+      "transcriptomics"
+    ],
+    "scores": {
+      "development": 12,
+      "single-cell": 10,
+      "transcriptomics": 7,
+      "genomics": 3,
+      "spatial": 3
+    }
+  },
+  "PIIS0092867422014635": {
+    "primary": "immunology",
+    "secondary": "single-cell",
+    "all": [
+      "immunology",
+      "single-cell",
+      "human"
+    ],
+    "scores": {
+      "immunology": 10,
+      "single-cell": 9,
+      "human": 5,
+      "neuroscience": 5,
+      "transcriptomics": 4
+    }
+  },
+  "PIIS0092867422014702": {
+    "primary": "transcriptomics",
+    "secondary": "single-cell",
+    "all": [
+      "transcriptomics",
+      "single-cell",
+      "epigenomics"
+    ],
+    "scores": {
+      "transcriptomics": 10,
+      "single-cell": 7,
+      "epigenomics": 5,
+      "development": 5,
+      "genomics": 2
+    }
+  },
+  "PIIS0092867422015239": {
+    "primary": "single-cell",
+    "secondary": "neuroscience",
+    "all": [
+      "single-cell",
+      "neuroscience",
+      "transcriptomics"
+    ],
+    "scores": {
+      "single-cell": 10,
+      "neuroscience": 7,
+      "transcriptomics": 6,
+      "spatial": 4,
+      "cell-atlas": 4
+    }
+  },
+  "PIIS009286742201529X": {
+    "primary": "epigenomics",
+    "secondary": "proteomics",
+    "all": [
+      "epigenomics",
+      "proteomics",
+      "development"
+    ],
+    "scores": {
+      "epigenomics": 7,
+      "proteomics": 5,
+      "development": 4,
+      "transcriptomics": 2,
+      "immunology": 2
+    }
+  },
+  "PIIS0092867422015355": {
+    "primary": "immunology",
+    "secondary": "crispr",
+    "all": [
+      "immunology",
+      "crispr",
+      "genomics"
+    ],
+    "scores": {
+      "immunology": 8,
+      "crispr": 7,
+      "genomics": 4,
+      "epigenomics": 3,
+      "cancer": 3
+    }
+  },
+  "PIIS0092867422015823": {
+    "primary": "epigenomics",
+    "secondary": "genomics",
+    "all": [
+      "epigenomics",
+      "genomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "epigenomics": 3,
+      "genomics": 2,
+      "transcriptomics": 2
+    }
+  },
+  "PIIS0092867423000028": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "genomics"
+    ],
+    "scores": {
+      "single-cell": 7,
+      "transcriptomics": 6,
+      "genomics": 3,
+      "human": 3,
+      "microbe": 2
+    }
+  },
+  "PIIS0092867423001034": {
+    "primary": "genomics",
+    "secondary": "immunology",
+    "all": [
+      "genomics",
+      "immunology",
+      "epigenomics"
+    ],
+    "scores": {
+      "genomics": 4,
+      "immunology": 4,
+      "epigenomics": 3,
+      "microbe": 2,
+      "evolution": 2
+    }
+  },
+  "PIIS0092867423001071": {
+    "primary": "evolution",
+    "secondary": "genomics",
+    "all": [
+      "evolution",
+      "genomics",
+      "development"
+    ],
+    "scores": {
+      "evolution": 4,
+      "genomics": 3,
+      "development": 3,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867423001095": {
+    "primary": "genomics",
+    "secondary": "proteomics",
+    "all": [
+      "genomics",
+      "proteomics",
+      "epigenomics"
+    ],
+    "scores": {
+      "genomics": 4,
+      "proteomics": 4,
+      "epigenomics": 4,
+      "development": 4,
+      "spatial": 3
+    }
+  },
+  "PIIS0092867423001617": {
+    "primary": "epigenomics",
+    "secondary": "genomics",
+    "all": [
+      "epigenomics",
+      "genomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "epigenomics": 6,
+      "genomics": 5,
+      "transcriptomics": 4,
+      "development": 4
+    }
+  },
+  "PIIS0092867423002866": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "spatial"
+    ],
+    "scores": {
+      "single-cell": 6,
+      "transcriptomics": 5,
+      "spatial": 4,
+      "development": 4,
+      "multi-omics": 3
+    }
+  },
+  "PIIS0092867423003008": {
+    "primary": "genomics",
+    "secondary": "proteomics",
+    "all": [
+      "genomics",
+      "proteomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "genomics": 4,
+      "proteomics": 4,
+      "transcriptomics": 2,
+      "crispr": 2
+    }
+  },
+  "PIIS0092867423003264": {
+    "primary": "genomics",
+    "secondary": "epigenomics",
+    "all": [
+      "genomics",
+      "epigenomics",
+      "crispr"
+    ],
+    "scores": {
+      "genomics": 6,
+      "epigenomics": 4,
+      "crispr": 4,
+      "cancer": 3,
+      "drug-discovery": 2
+    }
+  },
+  "PIIS0092867423003318": {
+    "primary": "genomics",
+    "secondary": "crispr",
+    "all": [
+      "genomics",
+      "crispr",
+      "epigenomics"
+    ],
+    "scores": {
+      "genomics": 4,
+      "crispr": 4,
+      "epigenomics": 2
+    }
+  },
+  "PIIS009286742300332X": {
+    "primary": "crispr",
+    "secondary": "single-cell",
+    "all": [
+      "crispr",
+      "single-cell",
+      "genomics"
+    ],
+    "scores": {
+      "crispr": 8,
+      "single-cell": 5,
+      "genomics": 4,
+      "development": 4,
+      "epigenomics": 3
+    }
+  },
+  "PIIS0092867423004129": {
+    "primary": "imaging",
+    "secondary": "spatial",
+    "all": [
+      "imaging",
+      "spatial",
+      "neuroscience"
+    ],
+    "scores": {
+      "imaging": 5,
+      "spatial": 3,
+      "neuroscience": 3,
+      "immunology": 3
+    }
+  },
+  "PIIS0092867423005433": {
+    "primary": "epigenomics",
+    "secondary": "genomics",
+    "all": [
+      "epigenomics",
+      "genomics",
+      "neuroscience"
+    ],
+    "scores": {
+      "epigenomics": 5,
+      "genomics": 3,
+      "neuroscience": 3,
+      "immunology": 3,
+      "transcriptomics": 2
+    }
+  },
+  "PIIS0092867423005962": {
+    "primary": "proteomics",
+    "secondary": "imaging",
+    "all": [
+      "proteomics",
+      "imaging",
+      "immunology"
+    ],
+    "scores": {
+      "proteomics": 4,
+      "imaging": 3,
+      "immunology": 3,
+      "genomics": 2,
+      "spatial": 2
+    }
+  },
+  "PIIS0092867423005974": {
+    "primary": "microbe",
+    "secondary": "genomics",
+    "all": [
+      "microbe",
+      "genomics",
+      "evolution"
+    ],
+    "scores": {
+      "microbe": 6,
+      "genomics": 4,
+      "evolution": 3,
+      "human": 2,
+      "immunology": 2
+    }
+  },
+  "PIIS0092867423006463": {
+    "primary": "genomics",
+    "secondary": "cancer",
+    "all": [
+      "genomics",
+      "cancer",
+      "transcriptomics"
+    ],
+    "scores": {
+      "genomics": 9,
+      "cancer": 6,
+      "transcriptomics": 4,
+      "human": 4,
+      "epigenomics": 2
+    }
+  },
+  "PIIS009286742300675X": {
+    "primary": "genomics",
+    "secondary": "transcriptomics",
+    "all": [
+      "genomics",
+      "transcriptomics",
+      "epigenomics"
+    ],
+    "scores": {
+      "genomics": 3,
+      "transcriptomics": 3,
+      "epigenomics": 2,
+      "human": 2,
+      "microbe": 2
+    }
+  },
+  "PIIS0092867423006761": {
+    "primary": "proteomics",
+    "secondary": "spatial",
+    "all": [
+      "proteomics",
+      "spatial",
+      "immunology"
+    ],
+    "scores": {
+      "proteomics": 4,
+      "spatial": 4,
+      "immunology": 4,
+      "genomics": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867423007377": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human",
+      "transcriptomics"
+    ],
+    "scores": {
+      "genomics": 6,
+      "human": 5,
+      "transcriptomics": 3,
+      "cancer": 3,
+      "drug-discovery": 3
+    }
+  },
+  "PIIS0092867423007420": {
+    "primary": "immunology",
+    "secondary": "single-cell",
+    "all": [
+      "immunology",
+      "single-cell",
+      "transcriptomics"
+    ],
+    "scores": {
+      "immunology": 7,
+      "single-cell": 4,
+      "transcriptomics": 3,
+      "human": 3,
+      "neuroscience": 3
+    }
+  },
+  "PIIS0092867423008024": {
+    "primary": "cancer",
+    "secondary": "genomics",
+    "all": [
+      "cancer",
+      "genomics",
+      "single-cell"
+    ],
+    "scores": {
+      "cancer": 6,
+      "genomics": 5,
+      "single-cell": 4,
+      "human": 4,
+      "development": 3
+    }
+  },
+  "PIIS0092867423008498": {
+    "primary": "immunology",
+    "secondary": "single-cell",
+    "all": [
+      "immunology",
+      "single-cell",
+      "cancer"
+    ],
+    "scores": {
+      "immunology": 10,
+      "single-cell": 7,
+      "cancer": 7,
+      "human": 4,
+      "transcriptomics": 3
+    }
+  },
+  "PIIS0092867423008541": {
+    "primary": "genomics",
+    "secondary": "crispr",
+    "all": [
+      "genomics",
+      "crispr",
+      "epigenomics"
+    ],
+    "scores": {
+      "genomics": 4,
+      "crispr": 3,
+      "epigenomics": 2,
+      "human": 2,
+      "mouse": 2
+    }
+  },
+  "PIIS0092867423008590": {
+    "primary": "single-cell",
+    "secondary": "neuroscience",
+    "all": [
+      "single-cell",
+      "neuroscience",
+      "human"
+    ],
+    "scores": {
+      "single-cell": 8,
+      "neuroscience": 7,
+      "human": 4,
+      "cell-atlas": 3,
+      "transcriptomics": 2
+    }
+  },
+  "PIIS0092867423009029": {
+    "primary": "immunology",
+    "secondary": "transcriptomics",
+    "all": [
+      "immunology",
+      "transcriptomics",
+      "epigenomics"
+    ],
+    "scores": {
+      "immunology": 6,
+      "transcriptomics": 4,
+      "epigenomics": 4,
+      "crispr": 4,
+      "genomics": 3
+    }
+  },
+  "PIIS009286742300908X": {
+    "primary": "immunology",
+    "secondary": "development",
+    "all": [
+      "immunology",
+      "development",
+      "transcriptomics"
+    ],
+    "scores": {
+      "immunology": 9,
+      "development": 9,
+      "transcriptomics": 4,
+      "single-cell": 4,
+      "epigenomics": 3
+    }
+  },
+  "PIIS0092867423009741": {
+    "primary": "epigenomics",
+    "secondary": "single-cell",
+    "all": [
+      "epigenomics",
+      "single-cell",
+      "genomics"
+    ],
+    "scores": {
+      "epigenomics": 10,
+      "single-cell": 9,
+      "genomics": 6,
+      "transcriptomics": 6,
+      "neuroscience": 5
+    }
+  },
+  "PIIS0092867423010401": {
+    "primary": "epigenomics",
+    "secondary": "transcriptomics",
+    "all": [
+      "epigenomics",
+      "transcriptomics",
+      "development"
+    ],
+    "scores": {
+      "epigenomics": 8,
+      "transcriptomics": 6,
+      "development": 6,
+      "genomics": 4,
+      "crispr": 4
+    }
+  },
+  "PIIS0092867423010826": {
+    "primary": "neuroscience",
+    "secondary": "proteomics",
+    "all": [
+      "neuroscience",
+      "proteomics",
+      "single-cell"
+    ],
+    "scores": {
+      "neuroscience": 7,
+      "proteomics": 3,
+      "single-cell": 3,
+      "genomics": 2,
+      "human": 2
+    }
+  },
+  "PIIS0092867423011753": {
+    "primary": "immunology",
+    "secondary": "genomics",
+    "all": [
+      "immunology",
+      "genomics",
+      "crispr"
+    ],
+    "scores": {
+      "immunology": 9,
+      "genomics": 4,
+      "crispr": 3,
+      "development": 3,
+      "single-cell": 2
+    }
+  },
+  "PIIS0092867423011819": {
+    "primary": "development",
+    "secondary": "transcriptomics",
+    "all": [
+      "development",
+      "transcriptomics",
+      "human"
+    ],
+    "scores": {
+      "development": 18,
+      "transcriptomics": 3,
+      "human": 2
+    }
+  },
+  "PIIS0092867423012205": {
+    "primary": "single-cell",
+    "secondary": "cancer",
+    "all": [
+      "single-cell",
+      "cancer",
+      "human"
+    ],
+    "scores": {
+      "single-cell": 6,
+      "cancer": 5,
+      "human": 4,
+      "immunology": 4,
+      "development": 4
+    }
+  },
+  "PIIS0092867423012229": {
+    "primary": "genomics",
+    "secondary": "transcriptomics",
+    "all": [
+      "genomics",
+      "transcriptomics",
+      "spatial"
+    ],
+    "scores": {
+      "genomics": 7,
+      "transcriptomics": 5,
+      "spatial": 5,
+      "cancer": 5,
+      "drug-discovery": 5
+    }
+  },
+  "PIIS0092867423012278": {
+    "primary": "imaging",
+    "secondary": "genomics",
+    "all": [
+      "imaging",
+      "genomics",
+      "spatial"
+    ],
+    "scores": {
+      "imaging": 3,
+      "genomics": 2,
+      "spatial": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS009286742301228X": {
+    "primary": "development",
+    "secondary": "metabolomics",
+    "all": [
+      "development",
+      "metabolomics",
+      "human"
+    ],
+    "scores": {
+      "development": 7,
+      "metabolomics": 4,
+      "human": 3,
+      "neuroscience": 3,
+      "genomics": 2
+    }
+  },
+  "PIIS0092867423012308": {
+    "primary": "development",
+    "secondary": "cell-atlas",
+    "all": [
+      "development",
+      "cell-atlas",
+      "single-cell"
+    ],
+    "scores": {
+      "development": 5,
+      "cell-atlas": 3,
+      "single-cell": 2,
+      "spatial": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867423012333": {
+    "primary": "development",
+    "secondary": "single-cell",
+    "all": [
+      "development",
+      "single-cell",
+      "neuroscience"
+    ],
+    "scores": {
+      "development": 10,
+      "single-cell": 7,
+      "neuroscience": 6,
+      "spatial": 4,
+      "immunology": 4
+    }
+  },
+  "PIIS0092867423013120": {
+    "primary": "single-cell",
+    "secondary": "genomics",
+    "all": [
+      "single-cell",
+      "genomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "single-cell": 7,
+      "genomics": 3,
+      "transcriptomics": 3,
+      "cell-atlas": 3,
+      "immunology": 3
+    }
+  },
+  "PIIS0092867424000588": {
+    "primary": "single-cell",
+    "secondary": "immunology",
+    "all": [
+      "single-cell",
+      "immunology",
+      "transcriptomics"
+    ],
+    "scores": {
+      "single-cell": 6,
+      "immunology": 6,
+      "transcriptomics": 4,
+      "cell-atlas": 3,
+      "development": 3
+    }
+  },
+  "PIIS009286742400059X": {
+    "primary": "microbe",
+    "secondary": "epigenomics",
+    "all": [
+      "microbe",
+      "epigenomics",
+      "imaging"
+    ],
+    "scores": {
+      "microbe": 3,
+      "epigenomics": 2,
+      "imaging": 2,
+      "cell-atlas": 2,
+      "immunology": 2
+    }
+  },
+  "PIIS0092867424000643": {
+    "primary": "cancer",
+    "secondary": "immunology",
+    "all": [
+      "cancer",
+      "immunology",
+      "genomics"
+    ],
+    "scores": {
+      "cancer": 13,
+      "immunology": 7,
+      "genomics": 4,
+      "transcriptomics": 4,
+      "epigenomics": 4
+    }
+  },
+  "PIIS0092867424000655": {
+    "primary": "genomics",
+    "secondary": "drug-discovery",
+    "all": [
+      "genomics",
+      "drug-discovery",
+      "biosensors"
+    ],
+    "scores": {
+      "genomics": 4,
+      "drug-discovery": 4,
+      "biosensors": 3,
+      "neuroscience": 3,
+      "human": 2
+    }
+  },
+  "PIIS0092867424001016": {
+    "primary": "drug-discovery",
+    "secondary": "genomics",
+    "all": [
+      "drug-discovery",
+      "genomics",
+      "proteomics"
+    ],
+    "scores": {
+      "drug-discovery": 3,
+      "genomics": 2,
+      "proteomics": 2,
+      "epigenomics": 2,
+      "microbe": 2
+    }
+  },
+  "PIIS0092867424001028": {
+    "primary": "crispr",
+    "secondary": "transcriptomics",
+    "all": [
+      "crispr",
+      "transcriptomics",
+      "genomics"
+    ],
+    "scores": {
+      "crispr": 8,
+      "transcriptomics": 6,
+      "genomics": 4,
+      "drug-discovery": 3,
+      "single-cell": 2
+    }
+  },
+  "PIIS0092867424001211": {
+    "primary": "genomics",
+    "secondary": "evolution",
+    "all": [
+      "genomics",
+      "evolution",
+      "development"
+    ],
+    "scores": {
+      "genomics": 6,
+      "evolution": 4,
+      "development": 3,
+      "epigenomics": 2,
+      "human": 2
+    }
+  },
+  "PIIS0092867424001272": {
+    "primary": "transcriptomics",
+    "secondary": "single-cell",
+    "all": [
+      "transcriptomics",
+      "single-cell",
+      "neuroscience"
+    ],
+    "scores": {
+      "transcriptomics": 5,
+      "single-cell": 5,
+      "neuroscience": 4,
+      "genomics": 2,
+      "immunology": 2
+    }
+  },
+  "PIIS0092867424001806": {
+    "primary": "proteomics",
+    "secondary": "single-cell",
+    "all": [
+      "proteomics",
+      "single-cell",
+      "spatial"
+    ],
+    "scores": {
+      "proteomics": 4,
+      "single-cell": 4,
+      "spatial": 4,
+      "imaging": 3,
+      "genomics": 2
+    }
+  },
+  "PIIS0092867424001855": {
+    "primary": "microbe",
+    "secondary": "metabolomics",
+    "all": [
+      "microbe",
+      "metabolomics",
+      "drug-discovery"
+    ],
+    "scores": {
+      "microbe": 5,
+      "metabolomics": 4,
+      "drug-discovery": 4,
+      "human": 3,
+      "cancer": 3
+    }
+  },
+  "PIIS0092867424002332": {
+    "primary": "single-cell",
+    "secondary": "spatial",
+    "all": [
+      "single-cell",
+      "spatial",
+      "immunology"
+    ],
+    "scores": {
+      "single-cell": 7,
+      "spatial": 7,
+      "immunology": 6,
+      "human": 5,
+      "transcriptomics": 4
+    }
+  },
+  "PIIS0092867424002344": {
+    "primary": "single-cell",
+    "secondary": "human",
+    "all": [
+      "single-cell",
+      "human",
+      "transcriptomics"
+    ],
+    "scores": {
+      "single-cell": 8,
+      "human": 5,
+      "transcriptomics": 4,
+      "neuroscience": 4,
+      "cell-atlas": 3
+    }
+  },
+  "PIIS0092867424002368": {
+    "primary": "imaging",
+    "secondary": "spatial",
+    "all": [
+      "imaging",
+      "spatial",
+      "epigenomics"
+    ],
+    "scores": {
+      "imaging": 3,
+      "spatial": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867424002484": {
+    "primary": "spatial",
+    "secondary": "epigenomics",
+    "all": [
+      "spatial",
+      "epigenomics",
+      "single-cell"
+    ],
+    "scores": {
+      "spatial": 5,
+      "epigenomics": 4,
+      "single-cell": 3,
+      "imaging": 3,
+      "neuroscience": 3
+    }
+  },
+  "PIIS0092867424002526": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human",
+      "cell-atlas"
+    ],
+    "scores": {
+      "genomics": 5,
+      "human": 4,
+      "cell-atlas": 2
+    }
+  },
+  "PIIS009286742400254X": {
+    "primary": "transcriptomics",
+    "secondary": "single-cell",
+    "all": [
+      "transcriptomics",
+      "single-cell",
+      "immunology"
+    ],
+    "scores": {
+      "transcriptomics": 6,
+      "single-cell": 6,
+      "immunology": 5,
+      "spatial": 4,
+      "human": 3
+    }
+  },
+  "PIIS0092867424003076": {
+    "primary": "neuroscience",
+    "secondary": "imaging",
+    "all": [
+      "neuroscience",
+      "imaging",
+      "transcriptomics"
+    ],
+    "scores": {
+      "neuroscience": 11,
+      "imaging": 4,
+      "transcriptomics": 3,
+      "single-cell": 2,
+      "immunology": 2
+    }
+  },
+  "PIIS009286742400312X": {
+    "primary": "cancer",
+    "secondary": "immunology",
+    "all": [
+      "cancer",
+      "immunology",
+      "human"
+    ],
+    "scores": {
+      "cancer": 9,
+      "immunology": 6,
+      "human": 5,
+      "genomics": 4,
+      "microbe": 4
+    }
+  },
+  "PIIS0092867424003155": {
+    "primary": "proteomics",
+    "secondary": "transcriptomics",
+    "all": [
+      "proteomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "proteomics": 6,
+      "transcriptomics": 2
+    }
+  },
+  "PIIS0092867424003180": {
+    "primary": "cancer",
+    "secondary": "development",
+    "all": [
+      "cancer",
+      "development",
+      "genomics"
+    ],
+    "scores": {
+      "cancer": 7,
+      "development": 4,
+      "genomics": 3,
+      "proteomics": 3,
+      "human": 3
+    }
+  },
+  "PIIS009286742400357X": {
+    "primary": "development",
+    "secondary": "transcriptomics",
+    "all": [
+      "development",
+      "transcriptomics",
+      "single-cell"
+    ],
+    "scores": {
+      "development": 11,
+      "transcriptomics": 7,
+      "single-cell": 7,
+      "spatial": 3,
+      "epigenomics": 3
+    }
+  },
+  "PIIS0092867424004021": {
+    "primary": "proteomics",
+    "secondary": "epigenomics",
+    "all": [
+      "proteomics",
+      "epigenomics",
+      "plant"
+    ],
+    "scores": {
+      "proteomics": 6,
+      "epigenomics": 3,
+      "plant": 3,
+      "development": 2
+    }
+  },
+  "PIIS0092867424004070": {
+    "primary": "development",
+    "secondary": "genomics",
+    "all": [
+      "development",
+      "genomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "development": 6,
+      "genomics": 2,
+      "transcriptomics": 2,
+      "single-cell": 2,
+      "crispr": 2
+    }
+  },
+  "PIIS0092867424004082": {
+    "primary": "single-cell",
+    "secondary": "immunology",
+    "all": [
+      "single-cell",
+      "immunology",
+      "development"
+    ],
+    "scores": {
+      "single-cell": 6,
+      "immunology": 6,
+      "development": 5,
+      "transcriptomics": 4,
+      "human": 4
+    }
+  },
+  "PIIS0092867424005178": {
+    "primary": "biosensors",
+    "secondary": "transcriptomics",
+    "all": [
+      "biosensors",
+      "transcriptomics",
+      "proteomics"
+    ],
+    "scores": {
+      "biosensors": 3,
+      "transcriptomics": 2,
+      "proteomics": 2,
+      "imaging": 2,
+      "immunology": 2
+    }
+  },
+  "PIIS0092867424005221": {
+    "primary": "genomics",
+    "secondary": "drug-discovery",
+    "all": [
+      "genomics",
+      "drug-discovery",
+      "microbe"
+    ],
+    "scores": {
+      "genomics": 4,
+      "drug-discovery": 4,
+      "microbe": 3,
+      "human": 2
+    }
+  },
+  "PIIS0092867424005324": {
+    "primary": "immunology",
+    "secondary": "cancer",
+    "all": [
+      "immunology",
+      "cancer",
+      "genomics"
+    ],
+    "scores": {
+      "immunology": 6,
+      "cancer": 3,
+      "genomics": 2,
+      "transcriptomics": 2,
+      "human": 2
+    }
+  },
+  "PIIS009286742400583X": {
+    "primary": "cancer",
+    "secondary": "genomics",
+    "all": [
+      "cancer",
+      "genomics",
+      "proteomics"
+    ],
+    "scores": {
+      "cancer": 11,
+      "genomics": 5,
+      "proteomics": 5,
+      "human": 5,
+      "immunology": 5
+    }
+  },
+  "PIIS0092867424006457": {
+    "primary": "transcriptomics",
+    "secondary": "crispr",
+    "all": [
+      "transcriptomics",
+      "crispr",
+      "single-cell"
+    ],
+    "scores": {
+      "transcriptomics": 6,
+      "crispr": 6,
+      "single-cell": 5,
+      "genomics": 3,
+      "epigenomics": 3
+    }
+  },
+  "PIIS0092867424007098": {
+    "primary": "neuroscience",
+    "secondary": "imaging",
+    "all": [
+      "neuroscience",
+      "imaging",
+      "genomics"
+    ],
+    "scores": {
+      "neuroscience": 5,
+      "imaging": 3,
+      "genomics": 2,
+      "epigenomics": 2,
+      "biosensors": 2
+    }
+  },
+  "PIIS0092867424007128": {
+    "primary": "immunology",
+    "secondary": "cancer",
+    "all": [
+      "immunology",
+      "cancer",
+      "single-cell"
+    ],
+    "scores": {
+      "immunology": 9,
+      "cancer": 8,
+      "single-cell": 7,
+      "transcriptomics": 4,
+      "human": 4
+    }
+  },
+  "PIIS009286742400833X": {
+    "primary": "genomics",
+    "secondary": "microbe",
+    "all": [
+      "genomics",
+      "microbe",
+      "human"
+    ],
+    "scores": {
+      "genomics": 3,
+      "microbe": 3,
+      "human": 2
+    }
+  },
+  "PIIS0092867424009085": {
+    "primary": "cancer",
+    "secondary": "drug-discovery",
+    "all": [
+      "cancer",
+      "drug-discovery",
+      "development"
+    ],
+    "scores": {
+      "cancer": 4,
+      "drug-discovery": 4,
+      "development": 3,
+      "transcriptomics": 2,
+      "proteomics": 2
+    }
+  },
+  "PIIS0092867424009140": {
+    "primary": "development",
+    "secondary": "transcriptomics",
+    "all": [
+      "development",
+      "transcriptomics",
+      "single-cell"
+    ],
+    "scores": {
+      "development": 4,
+      "transcriptomics": 3,
+      "single-cell": 3,
+      "human": 3,
+      "neuroscience": 3
+    }
+  },
+  "PIIS009286742400970X": {
+    "primary": "development",
+    "secondary": "crispr",
+    "all": [
+      "development",
+      "crispr",
+      "single-cell"
+    ],
+    "scores": {
+      "development": 7,
+      "crispr": 5,
+      "single-cell": 3,
+      "human": 3,
+      "immunology": 3
+    }
+  },
+  "PIIS0092867424009760": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human",
+      "drug-discovery"
+    ],
+    "scores": {
+      "genomics": 4,
+      "human": 4,
+      "drug-discovery": 3,
+      "epigenomics": 2,
+      "cell-atlas": 2
+    }
+  },
+  "PIIS0092867424010195": {
+    "primary": "transcriptomics",
+    "secondary": "single-cell",
+    "all": [
+      "transcriptomics",
+      "single-cell",
+      "genomics"
+    ],
+    "scores": {
+      "transcriptomics": 6,
+      "single-cell": 6,
+      "genomics": 5,
+      "development": 5,
+      "spatial": 4
+    }
+  },
+  "PIIS0092867424010213": {
+    "primary": "human",
+    "secondary": "genomics",
+    "all": [
+      "human",
+      "genomics",
+      "proteomics"
+    ],
+    "scores": {
+      "human": 4,
+      "genomics": 3,
+      "proteomics": 3,
+      "imaging": 3,
+      "cancer": 3
+    }
+  },
+  "PIIS0092867424010328": {
+    "primary": "genomics",
+    "secondary": "single-cell",
+    "all": [
+      "genomics",
+      "single-cell",
+      "human"
+    ],
+    "scores": {
+      "genomics": 8,
+      "single-cell": 4,
+      "human": 4,
+      "transcriptomics": 3,
+      "epigenomics": 3
+    }
+  },
+  "PIIS0092867424011449": {
+    "primary": "transcriptomics",
+    "secondary": "single-cell",
+    "all": [
+      "transcriptomics",
+      "single-cell",
+      "genomics"
+    ],
+    "scores": {
+      "transcriptomics": 6,
+      "single-cell": 6,
+      "genomics": 3,
+      "human": 3,
+      "crispr": 3
+    }
+  },
+  "PIIS0092867424011474": {
+    "primary": "development",
+    "secondary": "single-cell",
+    "all": [
+      "development",
+      "single-cell",
+      "transcriptomics"
+    ],
+    "scores": {
+      "development": 10,
+      "single-cell": 7,
+      "transcriptomics": 3,
+      "mouse": 3,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867424012017": {
+    "primary": "immunology",
+    "secondary": "neuroscience",
+    "all": [
+      "immunology",
+      "neuroscience",
+      "development"
+    ],
+    "scores": {
+      "immunology": 7,
+      "neuroscience": 5,
+      "development": 5,
+      "transcriptomics": 4,
+      "single-cell": 3
+    }
+  },
+  "PIIS0092867424012558": {
+    "primary": "epigenomics",
+    "secondary": "development",
+    "all": [
+      "epigenomics",
+      "development",
+      "genomics"
+    ],
+    "scores": {
+      "epigenomics": 8,
+      "development": 4,
+      "genomics": 3,
+      "proteomics": 2,
+      "single-cell": 2
+    }
+  },
+  "PIIS0092867424012686": {
+    "primary": "drug-discovery",
+    "secondary": "cancer",
+    "all": [
+      "drug-discovery",
+      "cancer",
+      "genomics"
+    ],
+    "scores": {
+      "drug-discovery": 5,
+      "cancer": 4,
+      "genomics": 3,
+      "development": 3,
+      "human": 2
+    }
+  },
+  "PIIS009286742401273X": {
+    "primary": "single-cell",
+    "secondary": "epigenomics",
+    "all": [
+      "single-cell",
+      "epigenomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "single-cell": 14,
+      "epigenomics": 8,
+      "transcriptomics": 7,
+      "plant": 6,
+      "development": 4
+    }
+  },
+  "PIIS0092867424013278": {
+    "primary": "cancer",
+    "secondary": "genomics",
+    "all": [
+      "cancer",
+      "genomics",
+      "human"
+    ],
+    "scores": {
+      "cancer": 8,
+      "genomics": 7,
+      "human": 5,
+      "drug-discovery": 3,
+      "development": 2
+    }
+  },
+  "PIIS0092867424013412": {
+    "primary": "cancer",
+    "secondary": "proteomics",
+    "all": [
+      "cancer",
+      "proteomics",
+      "single-cell"
+    ],
+    "scores": {
+      "cancer": 3,
+      "proteomics": 2,
+      "single-cell": 2,
+      "epigenomics": 2,
+      "human": 2
+    }
+  },
+  "PIIS0092867424013448": {
+    "primary": "proteomics",
+    "secondary": "spatial",
+    "all": [
+      "proteomics",
+      "spatial",
+      "crispr"
+    ],
+    "scores": {
+      "proteomics": 3,
+      "spatial": 3,
+      "crispr": 3,
+      "metabolomics": 2,
+      "imaging": 2
+    }
+  },
+  "PIIS0092867424014235": {
+    "primary": "cancer",
+    "secondary": "immunology",
+    "all": [
+      "cancer",
+      "immunology",
+      "drug-discovery"
+    ],
+    "scores": {
+      "cancer": 8,
+      "immunology": 6,
+      "drug-discovery": 4,
+      "human": 3,
+      "microbe": 3
+    }
+  },
+  "PIIS0092867424014260": {
+    "primary": "epigenomics",
+    "secondary": "transcriptomics",
+    "all": [
+      "epigenomics",
+      "transcriptomics",
+      "development"
+    ],
+    "scores": {
+      "epigenomics": 8,
+      "transcriptomics": 4,
+      "development": 3,
+      "genomics": 2,
+      "single-cell": 2
+    }
+  },
+  "PIIS0092867424014272": {
+    "primary": "immunology",
+    "secondary": "human",
+    "all": [
+      "immunology",
+      "human",
+      "cancer"
+    ],
+    "scores": {
+      "immunology": 7,
+      "human": 4,
+      "cancer": 4,
+      "development": 3,
+      "drug-discovery": 3
+    }
+  },
+  "PIIS0092867424014351": {
+    "primary": "epigenomics",
+    "secondary": "genomics",
+    "all": [
+      "epigenomics",
+      "genomics",
+      "neuroscience"
+    ],
+    "scores": {
+      "epigenomics": 9,
+      "genomics": 4,
+      "neuroscience": 4,
+      "transcriptomics": 3,
+      "development": 3
+    }
+  },
+  "PIIS0092867424014703": {
+    "primary": "development",
+    "secondary": "transcriptomics",
+    "all": [
+      "development",
+      "transcriptomics",
+      "human"
+    ],
+    "scores": {
+      "development": 5,
+      "transcriptomics": 3,
+      "human": 3,
+      "genomics": 2,
+      "proteomics": 2
+    }
+  },
+  "PIIS0092867425000315": {
+    "primary": "genomics",
+    "secondary": "evolution",
+    "all": [
+      "genomics",
+      "evolution"
+    ],
+    "scores": {
+      "genomics": 3,
+      "evolution": 3
+    }
+  },
+  "PIIS0092867425000327": {
+    "primary": "proteomics",
+    "secondary": "metabolomics",
+    "all": [
+      "proteomics",
+      "metabolomics",
+      "microbe"
+    ],
+    "scores": {
+      "proteomics": 6,
+      "metabolomics": 3,
+      "microbe": 3,
+      "drug-discovery": 3,
+      "genomics": 2
+    }
+  },
+  "PIIS0092867425001084": {
+    "primary": "microbe",
+    "secondary": "immunology",
+    "all": [
+      "microbe",
+      "immunology",
+      "evolution"
+    ],
+    "scores": {
+      "microbe": 3,
+      "immunology": 3,
+      "evolution": 3,
+      "genomics": 2,
+      "metabolomics": 2
+    }
+  },
+  "PIIS0092867425001540": {
+    "primary": "cell-atlas",
+    "secondary": "epigenomics",
+    "all": [
+      "cell-atlas",
+      "epigenomics"
+    ],
+    "scores": {
+      "cell-atlas": 3,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867425002028": {
+    "primary": "immunology",
+    "secondary": "transcriptomics",
+    "all": [
+      "immunology",
+      "transcriptomics",
+      "genomics"
+    ],
+    "scores": {
+      "immunology": 6,
+      "transcriptomics": 5,
+      "genomics": 4,
+      "single-cell": 4,
+      "human": 3
+    }
+  },
+  "PIIS0092867425002855": {
+    "primary": "neuroscience",
+    "secondary": "biosensors",
+    "all": [
+      "neuroscience",
+      "biosensors",
+      "imaging"
+    ],
+    "scores": {
+      "neuroscience": 5,
+      "biosensors": 3,
+      "imaging": 3,
+      "spatial": 2,
+      "drug-discovery": 2
+    }
+  },
+  "PIIS0092867425002867": {
+    "primary": "human",
+    "secondary": "development",
+    "all": [
+      "human",
+      "development",
+      "drug-discovery"
+    ],
+    "scores": {
+      "human": 4,
+      "development": 4,
+      "drug-discovery": 3,
+      "proteomics": 2,
+      "single-cell": 2
+    }
+  },
+  "PIIS0092867425002910": {
+    "primary": "immunology",
+    "secondary": "cancer",
+    "all": [
+      "immunology",
+      "cancer",
+      "single-cell"
+    ],
+    "scores": {
+      "immunology": 7,
+      "cancer": 6,
+      "single-cell": 5,
+      "human": 4,
+      "cell-atlas": 3
+    }
+  },
+  "PIIS0092867425003873": {
+    "primary": "development",
+    "secondary": "single-cell",
+    "all": [
+      "development",
+      "single-cell",
+      "transcriptomics"
+    ],
+    "scores": {
+      "development": 13,
+      "single-cell": 9,
+      "transcriptomics": 6,
+      "human": 3,
+      "cell-atlas": 3
+    }
+  },
+  "PIIS0092867425003964": {
+    "primary": "epigenomics",
+    "secondary": "genomics",
+    "all": [
+      "epigenomics",
+      "genomics",
+      "development"
+    ],
+    "scores": {
+      "epigenomics": 8,
+      "genomics": 4,
+      "development": 3,
+      "transcriptomics": 2,
+      "single-cell": 2
+    }
+  },
+  "PIIS0092867425003988": {
+    "primary": "cancer",
+    "secondary": "immunology",
+    "all": [
+      "cancer",
+      "immunology",
+      "genomics"
+    ],
+    "scores": {
+      "cancer": 4,
+      "immunology": 4,
+      "genomics": 3,
+      "epigenomics": 2,
+      "plant": 2
+    }
+  },
+  "PIIS0092867425005070": {
+    "primary": "epigenomics",
+    "secondary": "genomics",
+    "all": [
+      "epigenomics",
+      "genomics",
+      "proteomics"
+    ],
+    "scores": {
+      "epigenomics": 6,
+      "genomics": 3,
+      "proteomics": 3,
+      "cancer": 3,
+      "development": 3
+    }
+  },
+  "PIIS0092867425005653": {
+    "primary": "neuroscience",
+    "secondary": "metabolomics",
+    "all": [
+      "neuroscience",
+      "metabolomics",
+      "immunology"
+    ],
+    "scores": {
+      "neuroscience": 4,
+      "metabolomics": 3,
+      "immunology": 3,
+      "drug-discovery": 3,
+      "proteomics": 2
+    }
+  },
+  "PIIS0092867425005720": {
+    "primary": "transcriptomics",
+    "secondary": "spatial",
+    "all": [
+      "transcriptomics",
+      "spatial",
+      "crispr"
+    ],
+    "scores": {
+      "transcriptomics": 7,
+      "spatial": 6,
+      "crispr": 5,
+      "genomics": 3,
+      "single-cell": 3
+    }
+  },
+  "PIIS009286742500577X": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "epigenomics"
+    ],
+    "scores": {
+      "single-cell": 7,
+      "transcriptomics": 5,
+      "epigenomics": 3,
+      "human": 3,
+      "development": 3
+    }
+  },
+  "PIIS0092867425006221": {
+    "primary": "development",
+    "secondary": "single-cell",
+    "all": [
+      "development",
+      "single-cell",
+      "spatial"
+    ],
+    "scores": {
+      "development": 11,
+      "single-cell": 7,
+      "spatial": 6,
+      "transcriptomics": 5,
+      "cell-atlas": 3
+    }
+  },
+  "PIIS0092867425006294": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "epigenomics"
+    ],
+    "scores": {
+      "single-cell": 11,
+      "transcriptomics": 8,
+      "epigenomics": 8,
+      "development": 6,
+      "spatial": 5
+    }
+  },
+  "PIIS0092867425006737": {
+    "primary": "neuroscience",
+    "secondary": "imaging",
+    "all": [
+      "neuroscience",
+      "imaging",
+      "single-cell"
+    ],
+    "scores": {
+      "neuroscience": 5,
+      "imaging": 4,
+      "single-cell": 2,
+      "biosensors": 2,
+      "immunology": 2
+    }
+  },
+  "PIIS0092867425006865": {
+    "primary": "epigenomics",
+    "secondary": "single-cell",
+    "all": [
+      "epigenomics",
+      "single-cell",
+      "genomics"
+    ],
+    "scores": {
+      "epigenomics": 8,
+      "single-cell": 7,
+      "genomics": 3,
+      "transcriptomics": 2,
+      "human": 2
+    }
+  },
+  "PIIS0092867425007305": {
+    "primary": "neuroscience",
+    "secondary": "biosensors",
+    "all": [
+      "neuroscience",
+      "biosensors",
+      "single-cell"
+    ],
+    "scores": {
+      "neuroscience": 7,
+      "biosensors": 4,
+      "single-cell": 3,
+      "spatial": 2
+    }
+  },
+  "PIIS0092867425007433": {
+    "primary": "transcriptomics",
+    "secondary": "genomics",
+    "all": [
+      "transcriptomics",
+      "genomics",
+      "human"
+    ],
+    "scores": {
+      "transcriptomics": 4,
+      "genomics": 3,
+      "human": 3,
+      "single-cell": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867425009754": {
+    "primary": "genomics",
+    "secondary": "microbe",
+    "all": [
+      "genomics",
+      "microbe",
+      "human"
+    ],
+    "scores": {
+      "genomics": 6,
+      "microbe": 4,
+      "human": 3,
+      "development": 3,
+      "evolution": 3
+    }
+  },
+  "PIIS0092867425010372": {
+    "primary": "spatial",
+    "secondary": "single-cell",
+    "all": [
+      "spatial",
+      "single-cell",
+      "genomics"
+    ],
+    "scores": {
+      "spatial": 9,
+      "single-cell": 4,
+      "genomics": 3,
+      "transcriptomics": 3,
+      "crispr": 3
+    }
+  },
+  "PIIS0092867425011274": {
+    "primary": "imaging",
+    "secondary": "immunology",
+    "all": [
+      "imaging",
+      "immunology",
+      "genomics"
+    ],
+    "scores": {
+      "imaging": 7,
+      "immunology": 3,
+      "genomics": 2,
+      "plant": 2,
+      "evolution": 2
+    }
+  },
+  "PIIS0092867425011328": {
+    "primary": "immunology",
+    "secondary": "development",
+    "all": [
+      "immunology",
+      "development",
+      "single-cell"
+    ],
+    "scores": {
+      "immunology": 12,
+      "development": 8,
+      "single-cell": 6,
+      "cancer": 5,
+      "transcriptomics": 4
+    }
+  },
+  "PIIS0092867425011365": {
+    "primary": "crispr",
+    "secondary": "cancer",
+    "all": [
+      "crispr",
+      "cancer",
+      "immunology"
+    ],
+    "scores": {
+      "crispr": 6,
+      "cancer": 5,
+      "immunology": 5,
+      "genomics": 4,
+      "human": 3
+    }
+  },
+  "PIIS0092867425011912": {
+    "primary": "epigenomics",
+    "secondary": "cancer",
+    "all": [
+      "epigenomics",
+      "cancer",
+      "synthetic-biology"
+    ],
+    "scores": {
+      "epigenomics": 2,
+      "cancer": 2,
+      "synthetic-biology": 2
+    }
+  },
+  "PIIS0092867425012346": {
+    "primary": "epigenomics",
+    "secondary": "genomics",
+    "all": [
+      "epigenomics",
+      "genomics",
+      "transcriptomics"
+    ],
+    "scores": {
+      "epigenomics": 11,
+      "genomics": 7,
+      "transcriptomics": 6,
+      "development": 5,
+      "single-cell": 3
+    }
+  },
+  "PIIS0092867425014849": {
+    "primary": "proteomics",
+    "secondary": "drug-discovery",
+    "all": [
+      "proteomics",
+      "drug-discovery",
+      "human"
+    ],
+    "scores": {
+      "proteomics": 7,
+      "drug-discovery": 7,
+      "human": 4,
+      "imaging": 3,
+      "cancer": 3
+    }
+  },
+  "PIIS0092867425014977": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "human"
+    ],
+    "scores": {
+      "single-cell": 10,
+      "transcriptomics": 5,
+      "human": 4,
+      "drug-discovery": 4,
+      "genomics": 3
+    }
+  },
+  "PIIS0092867426000498": {
+    "primary": "development",
+    "secondary": "single-cell",
+    "all": [
+      "development",
+      "single-cell",
+      "transcriptomics"
+    ],
+    "scores": {
+      "development": 10,
+      "single-cell": 6,
+      "transcriptomics": 5,
+      "cell-atlas": 3,
+      "immunology": 3
+    }
+  },
+  "PIIS0092867426000541": {
+    "primary": "genomics",
+    "secondary": "human",
+    "all": [
+      "genomics",
+      "human",
+      "plant"
+    ],
+    "scores": {
+      "genomics": 5,
+      "human": 4,
+      "plant": 3,
+      "immunology": 3,
+      "development": 3
+    }
+  },
+  "PIIS0092867426001042": {
+    "primary": "human",
+    "secondary": "drug-discovery",
+    "all": [
+      "human",
+      "drug-discovery",
+      "neuroscience"
+    ],
+    "scores": {
+      "human": 4,
+      "drug-discovery": 4,
+      "neuroscience": 3,
+      "immunology": 3,
+      "genomics": 2
+    }
+  },
+  "PIIS009286742600108X": {
+    "primary": "genomics",
+    "secondary": "evolution",
+    "all": [
+      "genomics",
+      "evolution",
+      "single-cell"
+    ],
+    "scores": {
+      "genomics": 4,
+      "evolution": 3,
+      "single-cell": 2,
+      "multi-omics": 2,
+      "microbe": 2
+    }
+  },
+  "PIIS0092867426001121": {
+    "primary": "neuroscience",
+    "secondary": "imaging",
+    "all": [
+      "neuroscience",
+      "imaging",
+      "biosensors"
+    ],
+    "scores": {
+      "neuroscience": 6,
+      "imaging": 4,
+      "biosensors": 2,
+      "development": 2
+    }
+  },
+  "PIIS0092867426001169": {
+    "primary": "genomics",
+    "secondary": "immunology",
+    "all": [
+      "genomics",
+      "immunology",
+      "drug-discovery"
+    ],
+    "scores": {
+      "genomics": 3,
+      "immunology": 3,
+      "drug-discovery": 3,
+      "proteomics": 2,
+      "epigenomics": 2
+    }
+  },
+  "PIIS0092867426001637": {
+    "primary": "neuroscience",
+    "secondary": "imaging",
+    "all": [
+      "neuroscience",
+      "imaging",
+      "transcriptomics"
+    ],
+    "scores": {
+      "neuroscience": 7,
+      "imaging": 3,
+      "transcriptomics": 2,
+      "human": 2,
+      "immunology": 2
+    }
+  },
+  "PIIS0092867426001686": {
+    "primary": "immunology",
+    "secondary": "single-cell",
+    "all": [
+      "immunology",
+      "single-cell",
+      "human"
+    ],
+    "scores": {
+      "immunology": 8,
+      "single-cell": 6,
+      "human": 5,
+      "genomics": 4,
+      "transcriptomics": 2
+    }
+  },
+  "PIIS0092867426002229": {
+    "primary": "epigenomics",
+    "secondary": "single-cell",
+    "all": [
+      "epigenomics",
+      "single-cell",
+      "neuroscience"
+    ],
+    "scores": {
+      "epigenomics": 14,
+      "single-cell": 9,
+      "neuroscience": 8,
+      "transcriptomics": 4,
+      "multi-omics": 4
+    }
+  },
+  "PIIS0092867426002333": {
+    "primary": "neuroscience",
+    "secondary": "proteomics",
+    "all": [
+      "neuroscience",
+      "proteomics",
+      "human"
+    ],
+    "scores": {
+      "neuroscience": 9,
+      "proteomics": 5,
+      "human": 4,
+      "genomics": 2,
+      "transcriptomics": 2
+    }
+  },
+  "PIIS1674205226000808": {
+    "primary": "epigenomics",
+    "secondary": null,
+    "all": [
+      "epigenomics"
+    ],
+    "scores": {
+      "epigenomics": 3
+    }
+  }
+}

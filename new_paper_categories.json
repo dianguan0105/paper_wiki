@@ -1,0 +1,179 @@
+{
+  "PIIS0092867422012582": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "development"
+    ]
+  },
+  "PIIS0092867422013186": {
+    "primary": "proteomics",
+    "secondary": "genomics",
+    "all": [
+      "proteomics",
+      "genomics"
+    ]
+  },
+  "PIIS0092867422013241": {
+    "primary": "genomics",
+    "secondary": null,
+    "all": [
+      "genomics"
+    ]
+  },
+  "PIIS0092867422013599": {
+    "primary": "crispr",
+    "secondary": "immunology",
+    "all": [
+      "crispr",
+      "immunology",
+      "genomics"
+    ]
+  },
+  "PIIS0092867422014155": {
+    "primary": "development",
+    "secondary": "single-cell",
+    "all": [
+      "development",
+      "single-cell",
+      "transcriptomics"
+    ]
+  },
+  "PIIS0092867422014635": {
+    "primary": "single-cell",
+    "secondary": "neuroscience",
+    "all": [
+      "single-cell",
+      "neuroscience",
+      "immunology"
+    ]
+  },
+  "PIIS0092867422014702": {
+    "primary": "transcriptomics",
+    "secondary": "single-cell",
+    "all": [
+      "transcriptomics",
+      "single-cell",
+      "development"
+    ]
+  },
+  "PIIS0092867422015239": {
+    "primary": "single-cell",
+    "secondary": "neuroscience",
+    "all": [
+      "single-cell",
+      "neuroscience",
+      "transcriptomics"
+    ]
+  },
+  "PIIS009286742201529X": {
+    "primary": "epigenomics",
+    "secondary": "proteomics",
+    "all": [
+      "epigenomics",
+      "proteomics",
+      "development"
+    ]
+  },
+  "PIIS0092867422015355": {
+    "primary": "immunology",
+    "secondary": "crispr",
+    "all": [
+      "immunology",
+      "crispr",
+      "genomics"
+    ]
+  },
+  "PIIS0092867422015823": {
+    "primary": "epigenomics",
+    "secondary": "microbe",
+    "all": [
+      "epigenomics",
+      "microbe",
+      "genomics"
+    ]
+  },
+  "PIIS0092867423000028": {
+    "primary": "single-cell",
+    "secondary": "transcriptomics",
+    "all": [
+      "single-cell",
+      "transcriptomics",
+      "genomics"
+    ]
+  },
+  "PIIS0092867423001034": {
+    "primary": "genomics",
+    "secondary": "immunology",
+    "all": [
+      "genomics",
+      "immunology",
+      "epigenomics"
+    ]
+  },
+  "PIIS0092867423001071": {
+    "primary": "evolution",
+    "secondary": "genomics",
+    "all": [
+      "evolution",
+      "genomics",
+      "epigenomics"
+    ]
+  },
+  "PIIS0092867423001095": {
+    "primary": "epigenomics",
+    "secondary": "genomics",
+    "all": [
+      "epigenomics",
+      "genomics",
+      "proteomics"
+    ]
+  },
+  "PIIS0092867423001617": {
+    "primary": "epigenomics",
+    "secondary": "genomics",
+    "all": [
+      "epigenomics",
+      "genomics",
+      "transcriptomics"
+    ]
+  },
+  "PIIS0092867423002866": {
+    "primary": "single-cell",
+    "secondary": "spatial",
+    "all": [
+      "single-cell",
+      "spatial",
+      "transcriptomics"
+    ]
+  },
+  "PIIS0092867423003008": {
+    "primary": "genomics",
+    "secondary": "proteomics",
+    "all": [
+      "genomics",
+      "proteomics",
+      "transcriptomics"
+    ]
+  },
+  "PIIS0092867423003264": {
+    "primary": "genomics",
+    "secondary": "cancer",
+    "all": [
+      "genomics",
+      "cancer",
+      "crispr"
+    ]
+  },
+  "PIIS0092867423003318": {
+    "primary": "crispr",
+    "secondary": "genomics",
+    "all": [
+      "crispr",
+      "genomics",
+      "epigenomics"
+    ]
+  }
+}
